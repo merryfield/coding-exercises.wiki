@@ -11,8 +11,9 @@ Create a small React web application that meets the following requirements:
 * The application should keep track of each time the user successfully logs in or logs out.
 * When attempting to go directly to the Home or My Account pages when not authenticated, the application should force the user to successfully authenticate first. Once the user has successfully authenticated, the app should remember the page the user was trying to go to, and automatically bring them to that page.
 * The Home page displays a "Welcome Home!" message
-* The My Account page displays the list of all login/logout events and their associated timestamps for the logged in user
-* The My Account page displays a Logout button. When clicked, the button should log the user out.
+* The My Account page displays the list of all login/logout events and their associated timestamps for the logged in user.
+* The My Account page displays a "Clear History" button. When clicked, it clears the user's login/logout history events.
+* The My Account page displays a "Logout" button. When clicked, the button should log the user out.
 * The Home and My Account pages should have the same header and footer.
 * The header should display a menu with links to the Home and My Account pages
 * The footer should display the current date & time
