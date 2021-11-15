@@ -1,0 +1,19 @@
+Create a small React web application that meets the following requirements:
+
+* The application has three pages:
+  * An unauthenticated Login page where a user can enter their username and password
+  * An authenticated Home page which is only accessible to logged in users
+  * An authenticated My Account page which is only accessible to logged in users
+
+* Entering a username/password combination of me/letmein should successfully authenticate the user
+* The application should remember that the user has successfully logged in once they enter the correct username/password combination
+* The application should keep track of each time the user successfully logs in or logs out.
+* When attempting to go directly to the Home or My Account pages when not authenticated, the application should force the user to successfully authenticate first. Once the user has successfully authenticated, the app should remember the page the user was trying to go to, and automatically bring them to that page.
+* The Home page displays a "Welcome Home!" message
+* The My Account page displays the list of all login/logout events and their associated timestamps for the logged in user
+* The My Account page should have a Logout button to log the user out.
+* The Home and My Account pages should have the same header and footer.
+* The header should display a menu with links to the Home and My Account pages
+* The footer should display the current date & time
+* All pages should be responsive, and display appropriately when viewed on mobile devices.
+
